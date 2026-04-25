@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "170467463904",
+    "project_id": "garments-erp-2026",
+    "storage_bucket": "garments-erp-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170467463904:android:39ffddd2620c13ca927685",
+        "android_client_info": {
+          "package_name": "com.example.erpapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170467463904-epp87i65ss1i7901n9copfgh85cq4kln.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.erpapp",
+            "certificate_hash": "067277495e15da790540b7939a224f9dd63bdf6a"
+          }
+        },
+        {
+          "client_id": "170467463904-np8hsr9t9l1655actkj3ad0idr29khie.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSCaePqCNKtwo4LUbSOLId-zYyd1NS-Yo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170467463904-np8hsr9t9l1655actkj3ad0idr29khie.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170467463904-509ckermo8rnd58othvqqjnhue50b05k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.erpapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

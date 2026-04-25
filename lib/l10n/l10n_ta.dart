@@ -1,0 +1,18 @@
+const Map<String, String> l10nTa = {
+  'app_title': 'ஆடை ERP',
+  'login': 'உள்நுழை',
+  'dashboard': 'தகவல் பலகை',
+  'orders': 'ஆர்டர்கள்',
+  'stock': 'சரக்கு',
+  'cutting': 'வெட்டுதல்',
+  'bundles': 'கட்டுகள்',
+  'stitching': 'தையல்',
+  'qc': 'தர சோதனை',
+  'packing': 'பேக்கிங்',
+  'dispatch': 'அனுப்புதல்',
+  'workers': 'தொழிலாளர்கள்',
+  'expenses': 'செலவுகள்',
+  'salary': 'சம்பளம்',
+  'reports': 'அறிக்கைகள்',
+  'settings': 'அமைப்புகள்',
+};

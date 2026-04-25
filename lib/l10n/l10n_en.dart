@@ -1,0 +1,18 @@
+const Map<String, String> l10nEn = {
+  'app_title': 'Garments ERP',
+  'login': 'Login',
+  'dashboard': 'Dashboard',
+  'orders': 'Orders',
+  'stock': 'Stock',
+  'cutting': 'Cutting',
+  'bundles': 'Bundles',
+  'stitching': 'Stitching',
+  'qc': 'Quality Check',
+  'packing': 'Packing',
+  'dispatch': 'Dispatch',
+  'workers': 'Workers',
+  'expenses': 'Expenses',
+  'salary': 'Salary',
+  'reports': 'Reports',
+  'settings': 'Settings',
+};
